@@ -1,0 +1,7 @@
+MikScrollingBattleText WotLK 3.3.5a v1.00.000 - loot total count fix
+
+- Fixed item loot total display being one looted amount too high on WotLK 3.3.5a clients.
+- MSBTLoot.lua no longer adds parserEvent.amount to GetItemCount(itemLink) because the item count is often already updated when the loot event is parsed.
+- Keeps a fallback so the first pickup still displays at least the looted amount when GetItemCount has not updated yet.
+- Added fork metadata while preserving original author/version/interface metadata.
+- Release metadata normalized to preserve the original compatibility-facing version while tracking the fork separately.

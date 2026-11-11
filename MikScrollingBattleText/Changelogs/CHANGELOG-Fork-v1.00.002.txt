@@ -1,0 +1,3 @@
+MikScrollingBattleText v1.00.002
+
+- Fixed loot messages when the client returns the item amount as a string.

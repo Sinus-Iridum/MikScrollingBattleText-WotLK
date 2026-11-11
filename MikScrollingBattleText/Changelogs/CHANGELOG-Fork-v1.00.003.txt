@@ -1,0 +1,4 @@
+MikScrollingBattleText v1.00.003
+
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.

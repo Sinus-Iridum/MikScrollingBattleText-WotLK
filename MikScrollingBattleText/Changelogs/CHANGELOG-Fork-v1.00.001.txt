@@ -1,0 +1,6 @@
+MikScrollingBattleText v1.00.001
+
+- Correct initial pet-map invalidation (isPetNameStale -> isPetMapStale).
+- Correct consolidated Party and Raid health/power trigger categorization.
+- Correct the environmental FATIGUE trigger key by removing an accidental trailing
+  space.

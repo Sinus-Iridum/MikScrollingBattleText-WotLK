@@ -1,0 +1,17 @@
+MikScrollingBattleText WotLK 3.3.5a v1.00.001 - core bugfixes
+
+Fork source: MikScrollingBattleText 5.4.78 by Mikord
+Fork maintainer: Sinus_Iridum
+
+Fixes:
+- Protect profiles stamped as 1.0 by the early fork metadata convention so the legacy pre-5.2 migration does not delete valid custom triggers.
+- Correct initial pet-map invalidation (isPetNameStale -> isPetMapStale).
+- Restore the missing Physical+Frost (Froststrike) damage-school mapping.
+- Correct consolidated Party and Raid health/power trigger categorization.
+- Remove the invalid party5 unit choice from trigger options.
+- Restore Copy Profile name validation by correcting the validator function name.
+- Correct the environmental FATIGUE trigger key by removing an accidental trailing space.
+- Clear and reclaim stale icons when an active animation object is recycled at the per-area animation limit.
+
+Existing v1.00.000 loot-total behavior is intentionally unchanged.
+Standard TOC Version remains the original 5.4.78 for compatibility; fork version is tracked in X-Fork-Version.

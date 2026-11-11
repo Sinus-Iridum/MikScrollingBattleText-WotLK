@@ -1,0 +1,28 @@
+MikScrollingBattleText for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/MikScrollingBattleText-WotLK
+
+v1.00.003
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.00.002
+- Fixed loot messages when the client returns the item amount as a string.
+
+v1.00.001
+- Correct initial pet-map invalidation (isPetNameStale -> isPetMapStale).
+- Correct consolidated Party and Raid health/power trigger categorization.
+- Correct the environmental FATIGUE trigger key by removing an accidental trailing
+  space.
+
+v1.00.000
+- Fixed item loot total display being one looted amount too high on WotLK 3.3.5a
+  clients.
+- Added fork metadata while preserving original author/version/interface metadata.
+- MSBTLoot.lua no longer adds parserEvent.amount to GetItemCount(itemLink) because the
+  item count is often already updated when the loot event is parsed.
+
+v5.4.78
+- Release details unavailable.
+

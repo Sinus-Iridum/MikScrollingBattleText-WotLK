@@ -1,0 +1,6 @@
+MikScrollingBattleText WotLK 3.3.5a v1.00.002 - loot amount type hotfix
+
+- Fixed a Lua error in MSBTLoot.lua when parserEvent.amount is a numeric string on WotLK 3.3.5a.
+- The loot amount is now converted with tonumber() before numeric comparison.
+- Loot message replacements explicitly convert numeric totals back to strings.
+- Keeps the v1.00.001 core bugfixes and the working loot total-count correction intact.

@@ -1,0 +1,21 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/MikScrollingBattleText-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: MSBT [|cffffff80Options|r]
+## X-Fork-Version: 1.00.003
+## X-MikScrollingBattleTextBuild: WotLK 3.3.5a v1.00.003
+## Author: Mikord
+## X-Original-Author: Mikord
+## X-Original-Version: 5.4.78
+## X-Original-Interface: 30300
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## Notes: Load on demand options for Mik's Scrolling Battle Text
+## Dependencies: MikScrollingBattleText
+## LoadOnDemand: 1
+## X-Child-Of: MikScrollingBattleText
+Localization\localization.xml
+MSBTOptionsControls.lua
+MSBTOptionsPopups.lua
+MSBTOptionsMain.lua
+MSBTOptionsTabs.lua
